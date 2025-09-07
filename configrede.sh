@@ -5,7 +5,7 @@ echo "....    .   . .  .  . . .      ....... .     . .  .  ."
 echo ".       .   . .   . . . .            . .     . .   . ."
 echo ".....   ....  .    .. . ...... ....... ....... .    .."
 echo "script criado por Ednilson Junior"
-echo
+echo "Recife, 07 de setembro de 2025"
 echo
 echo
 echo "Esse script vai configurar seu ip fixo usando as configurações do Netplan."
